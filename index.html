@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Syed Ahmed Nawaz | Associate System Engineer: Cognitive Process Automation</title>
+<meta name="description" content="Syed Ahmed Nawaz: Application Developer in Bangalore, India specializing in Cognitive Process Automation. Watson APIs, Watsonx Orchestrate, Watsonx Assistant, RPA, Python and FastAPI.">
+<meta property="og:title" content="Syed Ahmed Nawaz | Cognitive Process Automation">
+<meta property="og:description" content="Turning process definitions into optimized cognitive solutions with Watsonx, RPA and Python.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--bg2:#F4F7FB;--ink:#161616;--mute:#525a66;--line:#DDE3EC;--blue:#0F62FE;--cy:#1192E8;--teal:#009D9A;--pur:#8A3FFC;--shadow:0 1px 2px rgba(22,22,22,.05),0 8px 24px rgba(15,98,254,.09);color-scheme:light}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.65;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+section{padding:92px 0}section.alt{background:var(--bg2)}
+h1,h2,h3{line-height:1.15;margin:0;letter-spacing:-.015em}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px;font-weight:600}
+.lead{color:var(--mute);max-width:62ch;margin:0 0 36px}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--blue),var(--cy),var(--pur));z-index:70}
+nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{max-width:1200px;display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{white-space:nowrap;font-weight:700;font-size:18px;display:flex;align-items:center;gap:10px}
+.logo i{width:22px;height:22px;display:grid;grid-template-columns:1fr 1fr;gap:3px}.logo i b{display:block;border-radius:2px;background:var(--blue)}.logo i b:nth-child(2){background:var(--cy)}.logo i b:nth-child(3){background:var(--teal)}.logo i b:nth-child(4){background:var(--pur)}
+.links{display:flex;gap:2px;align-items:center;white-space:nowrap}
+.links a,.links button.ks{padding:8px 11px;border-radius:6px;font-size:14px;font-weight:500;color:var(--mute);transition:.2s;border:0;background:none;font-family:inherit;cursor:pointer}
+.links a:hover,.links button.ks:hover{color:var(--ink)}.links a.on{color:var(--blue);background:rgba(15,98,254,.09)}
+.links a.dl{background:var(--blue);color:#fff;margin-left:4px;font-weight:600}.links a.dl:hover{background:#0043ce}
+.links button.ks{border:1px solid var(--line);margin-left:6px}
+kbd{font:600 11px/1 inherit;background:var(--bg2);border:1px solid var(--line);border-radius:4px;padding:3px 6px;margin-left:4px;color:var(--mute)}
+#menu{display:none;background:none;border:1px solid var(--line);border-radius:6px;padding:8px 12px;font:inherit;font-weight:600;color:var(--ink);cursor:pointer}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:6px;font-weight:600;font-size:15px;border:1px solid transparent;cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.primary{background:var(--blue);color:#fff;box-shadow:0 8px 20px rgba(15,98,254,.28)}.primary:hover{background:#0043ce}
+.ghost{background:#fff;border-color:var(--line);color:var(--ink)}.ghost:hover{border-color:var(--blue)}
+#home{padding:78px 0 66px;position:relative;overflow:hidden;background-image:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 72px);background-position:24px 0}
+#home::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 32% 40%,rgba(255,255,255,.82),#fff 80%)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;position:relative}
+.hi{color:var(--blue);font-weight:600;margin:0 0 12px}
+h1{font-size:clamp(38px,6.4vw,64px);font-weight:700}
+.role{font-size:clamp(19px,2.8vw,26px);font-weight:600;margin:18px 0 4px;min-height:1.4em;color:var(--mute)}
+.role b{color:var(--ink)}.caret{display:inline-block;width:2px;height:1em;background:var(--blue);margin-left:3px;vertical-align:-.12em;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.intro{max-width:52ch;color:var(--mute);margin:12px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+.soc{display:flex;gap:10px}
+.soc a{width:44px;height:44px;border-radius:8px;display:grid;place-items:center;background:#fff;border:1px solid var(--line);transition:.2s}
+.soc a:hover{color:var(--blue);border-color:var(--blue);transform:translateY(-2px)}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.chat{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+.ch{display:flex;align-items:center;gap:12px;padding:14px 16px;background:linear-gradient(135deg,var(--blue),var(--cy));color:#fff}
+.ch .av{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;font-weight:700;flex:none}
+.ch b{display:block;font-size:15px;line-height:1.2}.ch small{opacity:.9;font-size:12px}
+.ch .dot{margin-left:auto;width:9px;height:9px;border-radius:50%;background:#42e8a4;box-shadow:0 0 0 4px rgba(66,232,164,.3)}
+.log{height:292px;overflow:auto;padding:16px;display:flex;flex-direction:column;gap:10px;background:#fafbfd}
+.m{max-width:90%;padding:10px 13px;border-radius:12px;font-size:14.5px;line-height:1.5;animation:in .3s ease}
+.m.b{background:#fff;border:1px solid var(--line);align-self:flex-start;border-bottom-left-radius:4px}
+.m.u{background:var(--blue);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.m ul{margin:6px 0 0;padding-left:18px}.m li{margin-bottom:3px}
+.m .go{margin-top:10px;display:inline-block}
+.typing{display:flex;gap:4px;padding:14px}.typing i{width:7px;height:7px;border-radius:50%;background:var(--mute);animation:tp 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes tp{0%,60%,100%{opacity:.25;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.sug{display:flex;gap:8px;flex-wrap:wrap;padding:10px 14px;border-top:1px solid var(--line)}
+.cf{display:flex;gap:8px;padding:10px 14px 14px}
+.cf input{flex:1;min-width:0;font:inherit;font-size:14.5px;padding:10px 12px;border:1px solid var(--line);border-radius:6px}
+.cf input:focus{outline:2px solid var(--blue);border-color:var(--blue)}
+.cf button{font:inherit;font-weight:600;border:0;border-radius:6px;background:var(--blue);color:#fff;padding:0 16px;cursor:pointer}
+.note{font-size:12px;color:var(--mute);padding:0 16px 12px;margin:0}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:46px;position:relative}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;box-shadow:var(--shadow);border-top:3px solid var(--blue)}
+.kpi:nth-child(2){border-top-color:var(--cy)}.kpi:nth-child(3){border-top-color:var(--teal)}.kpi:nth-child(4){border-top-color:var(--pur)}
+.kpi b{display:block;font-size:34px;line-height:1.1;font-weight:700;color:var(--blue)}
+.kpi span{color:var(--mute);font-size:14px;font-weight:500}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{font-size:13px;font-weight:500;padding:5px 11px;border-radius:6px;background:#edf3ff;color:#0043ce;border:1px solid #d0e2ff;transition:.25s}
+.tag.hit{background:#fff0f7;border-color:#ffd6e8;color:#9f1853}
+.about{display:grid;grid-template-columns:1.2fr .8fr;gap:40px}
+.about p{margin:0 0 16px;color:var(--mute)}.about p:first-child{color:var(--ink);font-size:18px}
+.facts{display:grid;gap:14px;align-content:start}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 22px;box-shadow:var(--shadow)}
+.card small{display:block;color:var(--mute);font-weight:500;margin-bottom:2px}.card strong{font-size:16px}
+.tabs,.tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.chip{font:inherit;font-size:13.5px;font-weight:600;padding:8px 14px;border-radius:6px;border:1px solid var(--line);background:#fff;color:var(--mute);cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--blue);color:var(--ink)}.chip[aria-selected=true],.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.chip.sm{padding:6px 11px;font-size:13px}
+#capbody p{margin:0 0 16px;color:var(--mute);max-width:70ch}
+.rail{display:grid;grid-template-columns:repeat(7,1fr);position:relative;margin-bottom:22px}
+.rail::before,.rail::after{content:"";position:absolute;top:22px;left:7.143%;height:3px;border-radius:3px}
+.rail::before{right:7.143%;background:var(--line)}
+.rail::after{width:calc((100% - 14.286%)*var(--p,0));background:linear-gradient(90deg,var(--blue),var(--cy));transition:width .5s ease}
+.fn{position:relative;z-index:1;background:none;border:0;font:inherit;cursor:pointer;padding:0 2px;display:grid;justify-items:center;gap:10px;text-align:center;font-weight:600;font-size:13px;color:var(--mute);line-height:1.3}
+.fn i{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:#fff;border:3px solid var(--line);font-style:normal;font-size:15px;transition:.3s}
+.fn.done i{border-color:var(--blue);color:var(--blue)}
+.fn[aria-selected=true] i{background:var(--blue);color:#fff;box-shadow:0 0 0 6px rgba(15,98,254,.15)}
+.fn[aria-selected=true]{color:var(--ink)}
+#fdesc{min-height:92px}#fdesc h3{font-size:19px;margin-bottom:6px}#fdesc p{margin:0 0 6px;color:var(--mute);max-width:68ch}
+.tl{border-left:2px solid var(--line);margin-left:8px;padding-left:28px;position:relative}
+.tl::after{content:"";position:absolute;left:-2px;top:0;width:2px;height:var(--p,0%);background:linear-gradient(var(--blue),var(--cy));transition:height .2s}
+.job{position:relative}.job::before{content:"";position:absolute;left:-37px;top:8px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--blue)}
+.job h3{font-size:22px}.job .meta{color:var(--mute);font-weight:500;margin:4px 0 14px}
+.job ul{margin:0 0 16px;padding-left:20px;color:var(--mute)}.job li{margin-bottom:8px}
+.ex{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:18px}
+.exn{position:relative;font:inherit;text-align:left;padding:14px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;font-weight:600;font-size:13.5px;line-height:1.35;color:var(--mute);transition:.2s;animation:in .45s both;animation-delay:calc(var(--k)*.09s)}
+.exn b{display:block;font-size:12px;color:var(--blue);margin-bottom:4px}
+.exn:not(:last-child)::after{content:"→";position:absolute;right:-12px;top:50%;transform:translateY(-50%);color:var(--pur);font-weight:700;z-index:2;background:#fff;border-radius:50%;width:16px;text-align:center;font-size:13px}
+.exn:hover{border-color:var(--blue)}.exn[aria-selected=true]{border-color:var(--blue);background:#f3f7ff;color:var(--ink);box-shadow:var(--shadow)}
+#exd{min-height:90px}#exd h3{font-size:19px;margin-bottom:6px}#exd p{margin:0;color:var(--mute);max-width:70ch}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:8px}
+.proj{display:flex;flex-direction:column;border-radius:14px;padding:1px;background:linear-gradient(135deg,var(--blue),var(--cy),var(--pur));box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s}
+.proj:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(15,98,254,.22)}.proj[hidden]{display:none}
+.proj>div{background:#fff;border-radius:13px;padding:24px;height:100%;display:flex;flex-direction:column}
+.proj h3{font-size:19px;margin-bottom:10px}.proj p{color:var(--mute);margin:0 0 14px;font-size:15px}
+.proj .tags{margin-top:auto;margin-bottom:14px}
+.more{background:none;border:0;padding:0;font:inherit;font-weight:600;color:var(--blue);cursor:pointer;text-align:left}
+dialog{border:1px solid var(--line);border-radius:14px;padding:0;color:var(--ink);box-shadow:0 30px 80px rgba(22,22,22,.25)}
+dialog::backdrop{background:rgba(22,22,22,.35);backdrop-filter:blur(3px)}
+#pm{width:min(620px,92vw);max-height:86vh;overflow:auto}
+.mi{padding:28px}.mh{display:flex;justify-content:space-between;gap:16px;align-items:start;margin-bottom:14px}
+.mh h3{font-size:22px}.x{border:1px solid var(--line);background:#fff;border-radius:6px;width:38px;height:38px;font-size:16px;cursor:pointer;color:var(--mute);flex:none}
+.mi ul{margin:16px 0 0;padding-left:20px;color:var(--mute)}.mi li{margin-bottom:9px}
+#pal{width:min(580px,92vw);margin:12vh auto auto}
+#pal input{width:100%;border:0;border-bottom:1px solid var(--line);padding:18px 20px;font:inherit;font-size:16px;outline:0;border-radius:14px 14px 0 0}
+#pal ul{list-style:none;margin:0;padding:8px;max-height:46vh;overflow:auto}
+#pal li{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border-radius:6px;cursor:pointer;font-weight:500;font-size:14.5px}
+#pal li small{color:var(--mute)}#pal li[aria-selected=true]{background:rgba(15,98,254,.1);color:var(--blue)}
+#pal .hint{padding:10px 16px;border-top:1px solid var(--line);color:var(--mute);font-size:12.5px}
+.edu{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.edu .yr{color:var(--blue);font-weight:600;font-size:14px}.edu h3{font-size:17px;margin:6px 0 4px}.edu p{margin:0;color:var(--mute);font-size:14.5px}
+.certs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}.certs .card{font-weight:600;font-size:15px}
+.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px}
+.cl a,.cl button{display:flex;justify-content:space-between;align-items:center;width:100%;padding:14px 0;border:0;border-bottom:1px solid var(--line);background:none;font:inherit;font-weight:500;color:var(--ink);cursor:pointer;text-align:left}
+.cl a:hover,.cl button:hover{color:var(--blue)}.cl small{color:var(--mute);font-weight:500}
+#f{display:grid;gap:16px}#f label{font-weight:500;font-size:14px;display:grid;gap:6px}
+#f input,#f textarea{font:inherit;padding:12px 14px;border-radius:6px;border:1px solid var(--line);background:#fff;color:var(--ink)}
+#f input:focus,#f textarea:focus{outline:2px solid var(--blue);border-color:var(--blue)}#f textarea{min-height:130px;resize:vertical}
+.err{color:#c0392b;font-size:13px;font-weight:500;min-height:1em}#ok{font-weight:600;min-height:1.4em}
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}footer .fl{display:flex;gap:16px;flex-wrap:wrap}
+footer small{display:block;width:100%;font-size:12px;opacity:.85}
+#top{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow);cursor:pointer;display:grid;place-items:center;opacity:0;pointer-events:none;transition:.3s;color:var(--blue)}
+#top.show{opacity:1;pointer-events:auto}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;transition-delay:var(--d,0s)}.rv.show{opacity:1;transform:none}
+@media(max-width:1100px){.hero,.about,.contact{grid-template-columns:1fr}.projects,.edu,.certs{grid-template-columns:1fr 1fr}.kpis{grid-template-columns:1fr 1fr}.ex{grid-template-columns:1fr 1fr}.exn::after{display:none}
+#menu{display:block}.links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;background:rgba(255,255,255,.97);padding:12px 24px 18px;border-bottom:1px solid var(--line)}.links.open{display:flex}.links a.dl,.links button.ks{margin:6px 0 0;text-align:center}}
+@media(max-width:700px){section{padding:68px 0}.projects,.edu,.certs{grid-template-columns:1fr}.ex{grid-template-columns:1fr}.rail{grid-template-columns:repeat(4,1fr);row-gap:18px}.rail::before,.rail::after{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<nav aria-label="Main"><div class="wrap">
+<a href="#home" class="logo"><i aria-hidden="true"><b></b><b></b><b></b><b></b></i>Syed Ahmed Nawaz</a>
+<button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+<div class="links" id="links">
+<a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#delivery">Delivery</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+<button type="button" class="ks" id="kbtn">Search<kbd>Ctrl K</kbd></button>
+<a class="dl" href="Syed_Ahmed_Nawaz_Associate_System_Engineer_Resume.docx" download>Resume</a>
+</div></div></nav>
+<main>
+<section id="home"><div class="wrap">
+<div class="hero">
+<div>
+<p class="hi">Hi, I’m</p>
+<h1>Syed Ahmed Nawaz</h1>
+<div class="role"><b id="typed"></b><span class="caret"></span></div>
+<p class="intro">Application Developer in Bangalore (B.Tech, Artificial Intelligence &amp; Data Science) specializing in Cognitive Process Automation. I convert process definitions into optimized cognitive solutions with Watson APIs, Watsonx Orchestrate and Watsonx Assistant.</p>
+<div class="cta"><a class="btn primary" href="#projects">Explore my work</a><a class="btn ghost" href="Syed_Ahmed_Nawaz_Associate_System_Engineer_Resume.docx" download>Download resume</a></div>
+<div class="soc">
+<a href="https://github.com/Syed-Ahmed-shan" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+<a href="https://linkedin.com/in/syed-ahmad-nawaz-31a60a271" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg></a>
+<a href="mailto:ahmedsyed200326@gmail.com" aria-label="Email"><svg class="i" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></a>
+</div></div>
+<div class="chat" role="region" aria-label="Resume assistant">
+<div class="ch"><span class="av" aria-hidden="true">S</span><div><b>Resume assistant</b><small>Rule-based · answers come from my resume</small></div><span class="dot" aria-hidden="true"></span></div>
+<div class="log" id="log" role="log" aria-live="polite"></div>
+<div class="sug" id="sug"></div>
+<form class="cf" id="cf"><input id="cq" type="text" placeholder="Ask about skills, projects, contact…" aria-label="Ask a question" autocomplete="off"><button type="submit">Ask</button></form>
+</div>
+</div>
+<div class="kpis" id="kpis"></div>
+</div></section>
+
+<section id="about" class="alt"><div class="wrap">
+<h2 class="rv">About me</h2><p class="lead rv">From a process definition to a delivered, optimized solution.</p>
+<div class="about">
+<div class="rv">
+<p>I’m an Application Developer specializing in Cognitive Process Automation. I convert process definitions into optimized cognitive solutions using Watson APIs, Watsonx products, Watsonx Orchestrate and Watsonx Assistant, and Cognitive Assistance accelerators such as Agent Assist and User Assist.</p>
+<p>I’m experienced in using IDCP and the IBM Consulting Advantage platform (MethodX, assets and assistants) to support solution development.</p>
+<p>I collaborate with clients, Automation Project Managers and RPA Architects to deliver end-to-end solutions that optimize service delivery, ensuring high-quality solution delivery with project teams and stakeholders throughout the project lifecycle.</p>
+</div>
+<div class="facts">
+<div class="card rv"><small>Degree</small><strong>B.Tech, Artificial Intelligence &amp; Data Science</strong></div>
+<div class="card rv" style="--d:.08s"><small>Leadership</small><strong>President, AI &amp; DS Student Association</strong></div>
+<div class="card rv" style="--d:.16s"><small>Location</small><strong>Bangalore, India</strong></div>
+</div></div></div></section>
+
+<section id="skills"><div class="wrap">
+<h2 class="rv">Skills</h2><p class="lead rv">Pick an area to explore. Press <kbd>Ctrl K</kbd> to search any skill.</p>
+<div class="tabs rv" id="tabs" role="tablist" aria-label="Skill areas"></div>
+<div class="card rv" id="capbody" role="tabpanel"></div></div></section>
+
+<section id="delivery" class="alt"><div class="wrap">
+<h2 class="rv">How I deliver: the MethodX approach</h2><p class="lead rv">Select a stage, or press play to walk through all seven.</p>
+<div class="rv"><div class="rail" id="rail" role="tablist" aria-label="MethodX stages"></div>
+<div class="card"><div id="fdesc" role="tabpanel" aria-live="polite"></div><button type="button" class="chip" id="play" style="margin-top:12px">Play walkthrough</button></div></div></div></section>
+
+<section id="experience"><div class="wrap">
+<h2 class="rv">Experience</h2><p class="lead rv">Cognitive Process Automation applied to repetitive, high-volume customer workflows.</p>
+<div class="tl" id="tl"><div class="job rv">
+<h3>Software Engineer Intern</h3><div class="meta">Adept AI Solution Ltd (UK) · Jan 2026 – Apr 2026</div>
+<ul><li>Converted process definitions into optimized cognitive solutions using Watsonx Orchestrate and Watsonx Assistant with Watson APIs, applying Cognitive Process Automation to repetitive, high-volume customer workflows.</li>
+<li>Used Cognitive Assistance accelerators such as Agent Assist and User Assist for faster, more accurate answers.</li>
+<li>Followed the MethodX approach (requirements, analysis, design, development, testing, deployment and monitoring), reused assets and used assistants for coding, documentation and testing via IDCP.</li>
+<li>Collaborated with clients, Automation Project Managers and RPA Architects to deliver end-to-end solutions, and supported solution delivery with the project team and stakeholders.</li></ul>
+<div class="tags"><span class="tag">Watsonx Orchestrate</span><span class="tag">Watsonx Assistant</span><span class="tag">Watson APIs</span><span class="tag">MethodX</span><span class="tag">IDCP</span></div>
+</div></div></div></section>
+
+<section id="projects" class="alt"><div class="wrap">
+<h2 class="rv">Projects</h2><p class="lead rv">Pick a project to see how it was put together, then select any step for details.</p>
+<div class="tools rv" id="etabs" role="tablist" aria-label="Project solutions"></div>
+<div class="ex" id="ex" role="tablist" aria-label="Solution steps"></div>
+<div class="card" id="exd" aria-live="polite"></div>
+<div style="height:48px"></div>
+<div class="tools rv" id="pf" role="group" aria-label="Filter projects"></div>
+<div class="projects" id="pg"></div></div></section>
+
+<section id="education"><div class="wrap">
+<h2 class="rv">Education</h2><p class="lead rv">Academic background.</p>
+<div class="edu">
+<div class="card rv"><span class="yr">2022 – 2026</span><h3>B.Tech, Artificial Intelligence &amp; Data Science</h3><p>Viswam Engineering College, Madanapalli</p></div>
+<div class="card rv" style="--d:.08s"><span class="yr">2020 – 2022</span><h3>Intermediate (MPC)</h3><p>Bharathi Junior College, Madanapalle</p></div>
+<div class="card rv" style="--d:.16s"><span class="yr">2019 – 2020</span><h3>Schooling</h3><p>Indian Public School, Madanapalle</p></div>
+</div>
+<h2 class="rv" style="margin-top:72px;font-size:28px">Certifications &amp; leadership</h2>
+<div class="certs" style="margin-top:24px">
+<div class="card rv">IBM Cloud Fundamentals</div><div class="card rv" style="--d:.06s">NPTEL Software Engineering</div><div class="card rv" style="--d:.12s">MERN Stack (AlgoPrep)</div><div class="card rv" style="--d:.18s">Java Automation Testing (QSpiders)</div>
+</div>
+<div class="card rv"><strong>President, AI &amp; DS Student Association</strong><br><span style="color:var(--mute)">Led student AI activities and collaboration.</span></div>
+</div></section>
+
+<section id="contact" class="alt"><div class="wrap">
+<h2 class="rv">Contact</h2><p class="lead rv">Open to Associate System Engineer and Cognitive Process Automation roles. Send a message or reach out directly.</p>
+<div class="contact">
+<div class="cl rv">
+<button type="button" id="copy"><span>ahmedsyed200326@gmail.com</span><small id="cm">Copy</small></button>
+<a href="tel:+918019262003"><span>+91 8019262003</span><small>Call</small></a>
+<a href="https://linkedin.com/in/syed-ahmad-nawaz-31a60a271" target="_blank" rel="noopener"><span>LinkedIn</span><small>Open</small></a>
+<a href="https://github.com/Syed-Ahmed-shan" target="_blank" rel="noopener"><span>GitHub</span><small>Open</small></a>
+</div>
+<form id="f" class="rv" novalidate>
+<label>Name<input id="n" autocomplete="name"><span class="err" id="en"></span></label>
+<label>Email<input id="e" type="email" autocomplete="email"><span class="err" id="ee"></span></label>
+<label>Message<textarea id="m"></textarea><span class="err" id="em"></span></label>
+<button class="btn primary" type="submit" style="justify-self:start">Send message</button>
+<div id="ok" role="status"></div>
+</form></div></div></section>
+</main>
+<footer><div class="wrap">
+<span>© <span id="yr">2026</span> Syed Ahmed Nawaz</span>
+<div class="fl"><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a><a href="https://github.com/Syed-Ahmed-shan" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/syed-ahmad-nawaz-31a60a271" target="_blank" rel="noopener">LinkedIn</a></div>
+<small>This is a personal portfolio and is not affiliated with or endorsed by IBM. IBM, Watson and watsonx are trademarks of International Business Machines Corporation.</small>
+</div></footer>
+<button id="top" aria-label="Back to top"><svg class="i" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></svg></button>
+
+<dialog id="pm" aria-labelledby="pt"><div class="mi"><div class="mh"><h3 id="pt"></h3><button type="button" class="x" id="px" aria-label="Close">✕</button></div><div id="pb"></div></div></dialog>
+<dialog id="pal" aria-label="Search"><input id="pq" type="text" placeholder="Search sections, projects, skills…" aria-label="Search" autocomplete="off"><ul id="pl" role="listbox"></ul><div class="hint">↑ ↓ to move · Enter to open · Esc to close</div></dialog>
+
+<script>
+var RM=matchMedia("(prefers-reduced-motion:reduce)").matches,$=function(i){return document.getElementById(i)};
+var esc=function(x){return x.replace(/&/g,"&amp;").replace(/</g,"&lt;")};
+var CAP=[["Cognitive Process Automation","Converting process definitions into optimized cognitive solutions and end-to-end solutions that optimize service delivery.","Cognitive Process Automation|Process Definitions|Optimized Cognitive Solutions|RPA|End-to-End Solutions|Service Delivery"],
+["Watson & Watsonx","Building with Watson APIs, Watsonx products, Watsonx Orchestrate and Watsonx Assistant, plus Cognitive Assistance accelerators such as Agent Assist and User Assist.","Watson APIs|Watsonx Products|Watsonx Orchestrate|Watsonx Assistant|Cognitive Assistance Accelerators|Agent Assist|User Assist"],
+["IBM Consulting Advantage","Using IDCP and the IBM Consulting Advantage platform (MethodX, assets and assistants) to support solution development.","IDCP|IBM Consulting Advantage Platform|MethodX|Assets|Assistants"],
+["Development","Python and FastAPI back ends, React and Next.js front ends, Firebase, Gemini/LLMs and REST APIs, tested with Postman and versioned in Git/GitHub.","Python|FastAPI|React|Next.js|Firebase|Gemini/LLMs|REST APIs|Postman|Git/GitHub"],
+["Delivery & collaboration","Working with clients, Automation Project Managers, RPA Architects and stakeholders to deliver high-quality solutions across the project lifecycle.","Clients|Automation Project Managers|RPA Architects|Stakeholders|Solution Delivery|Project Lifecycle|High-Quality Delivery"]];
+var MX=[["Requirements","Starting from process definitions, collaborating with clients, Automation Project Managers and RPA Architects."],["Analysis","A stage of the MethodX approach I followed on the internship."],["Design","A stage of the MethodX approach I followed on the internship."],["Development","Reused assets and used assistants for coding via IDCP, building with Watsonx Orchestrate, Watsonx Assistant and Watson APIs."],["Testing","Used assistants for testing via IDCP, and tested APIs with Postman."],["Deployment","Deployed a Watsonx Assistant interface in the Heart Disease Prediction project."],["Monitoring","A stage of the MethodX approach I followed on the internship."]];
+var X=[["AI CRM Assistant for Healthcare Professionals",[["Process definitions","The CRM process definitions are the starting point of the solution."],["Watsonx Orchestrate & Assistant","Designed and built an end-to-end cognitive solution with Watsonx Orchestrate and Watsonx Assistant, converting CRM process definitions into optimized cognitive solutions through Cognitive Process Automation."],["Watson APIs & Watsonx products","Integrated Watson APIs and Watsonx products with Python and FastAPI."],["Agent Assist & User Assist","Added Agent Assist and User Assist style Cognitive Assistance accelerators for faster, more accurate responses."],["IBM Consulting Advantage","Used the IBM Consulting Advantage platform (IDCP, MethodX, assets and assistants) to speed up development and deliver the solution with stakeholders."]]],
+["Employee Management System",[["Employee workflows","Process definitions for employee workflows are the starting point."],["RPA + CPA principles","Automated employee workflows by turning process definitions into optimized solutions with RPA and Cognitive Process Automation principles using Python and Firebase."],["Automation reviews","Worked with Automation Project Managers and RPA Architects style reviews."],["API testing","Tested APIs with Postman."],["Delivery","Used Git/GitHub to deliver end-to-end solutions that optimize service delivery, with high-quality solution delivery across the project lifecycle."]]],
+["Heart Disease Prediction System",[["Clinical process definitions","Clinical process definitions were turned into optimized cognitive solutions."],["Python prediction solution","Built a prediction solution in Python."],["Watson APIs & Watsonx products","Used Watson APIs and Watsonx products in the solution."],["Watsonx Assistant interface","Deployed a Watsonx Assistant interface so users could ask questions and get predictions, supported by Cognitive Assistance tooling."],["Documentation & review","Documented the work in MethodX stages with reusable assets and reviewed it with stakeholders."]]]];
+var P=[["AI CRM Assistant for Healthcare Professionals","An end-to-end cognitive solution built with Watsonx Orchestrate and Watsonx Assistant.","Watsonx Orchestrate|Watsonx Assistant|Python","Watsonx|Python|FastAPI",["Designed and built an end-to-end cognitive solution with Watsonx Orchestrate and Watsonx Assistant, converting CRM process definitions into optimized cognitive solutions through Cognitive Process Automation","Integrated Watson APIs and Watsonx products with Python and FastAPI, and added Agent Assist and User Assist style Cognitive Assistance accelerators for faster, more accurate responses","Used the IBM Consulting Advantage platform (IDCP, MethodX, assets and assistants) to speed up development and deliver the solution with stakeholders"]],
+["Employee Management System","Employee workflow automation with RPA and Cognitive Process Automation principles.","RPA|Process Automation|Python|Firebase","RPA|Python|Firebase",["Automated employee workflows by turning process definitions into optimized solutions with RPA and Cognitive Process Automation principles using Python and Firebase","Worked with Automation Project Managers and RPA Architects style reviews, tested APIs with Postman and used Git/GitHub to deliver end-to-end solutions that optimize service delivery","Delivered with high-quality solution delivery across the project lifecycle"]],
+["Heart Disease Prediction System","A Python prediction solution with a Watsonx Assistant interface for questions and predictions.","Watson APIs|Python|Machine Learning","Watsonx|Python",["Built a prediction solution in Python and used Watson APIs and Watsonx products to turn clinical process definitions into optimized cognitive solutions","Deployed a Watsonx Assistant interface so users could ask questions and get predictions, supported by Cognitive Assistance tooling","Documented the work in MethodX stages with reusable assets and reviewed it with stakeholders"]]];
+var nSk=CAP.reduce(function(a,c){return a+c[2].split("|").length},0);
+var K=[[P.length,"Projects"],[4,"Months as a software engineering intern"],[nSk,"Skills across "+CAP.length+" areas"],[MX.length,"MethodX stages followed"]];
+$("kpis").innerHTML=K.map(function(k,i){return '<div class="kpi rv" style="--d:'+i*.07+'s"><b data-n="'+k[0]+'">'+(RM?k[0]:0)+'</b><span>'+k[1]+'</span></div>'}).join("");
+// resume assistant (rule-based)
+var KB=[
+{k:["special","cognitive","about","who","summary","introduce"],a:"Syed is an Application Developer (B.Tech, AI &amp; Data Science) specializing in <b>Cognitive Process Automation</b>. He converts process definitions into optimized cognitive solutions using Watson APIs, Watsonx products, Watsonx Orchestrate and Watsonx Assistant, plus Cognitive Assistance accelerators like Agent Assist and User Assist.",g:["about","About Syed"]},
+{k:["watson","watsonx","orchestrate","tool","ibm","accelerator","agent","idcp","platform"],a:"<b>Watson &amp; Watsonx:</b> Watson APIs, Watsonx products, Watsonx Orchestrate, Watsonx Assistant, and Agent Assist / User Assist accelerators.<br><b>IBM Consulting Advantage:</b> IDCP, MethodX, assets and assistants.",g:["skills","See all skills"]},
+{k:["project","built","portfolio","work"],a:"Three projects:<ul><li><b>AI CRM Assistant for Healthcare Professionals</b>: an end-to-end cognitive solution with Watsonx Orchestrate and Watsonx Assistant.</li><li><b>Employee Management System</b>: employee workflow automation with RPA and CPA principles (Python, Firebase).</li><li><b>Heart Disease Prediction System</b>: a Python prediction solution with a Watsonx Assistant interface.</li></ul>",g:["projects","Open projects"]},
+{k:["methodx","lifecycle","approach","stage","method"],a:"Syed follows the <b>MethodX</b> approach: requirements, analysis, design, development, testing, deployment and monitoring, reusing assets and using assistants for coding, documentation and testing via IDCP.",g:["delivery","Walk through the stages"]},
+{k:["intern","experience","adept","job","employ","career"],a:"<b>Software Engineer Intern</b> at Adept AI Solution Ltd (UK), Jan to Apr 2026. He converted process definitions into optimized cognitive solutions with Watsonx Orchestrate, Watsonx Assistant and Watson APIs, applying Cognitive Process Automation to repetitive, high-volume customer workflows.",g:["experience","See experience"]},
+{k:["python","fastapi","react","next","firebase","gemini","llm","postman","git","stack","tech","develop","code","program","language"],a:"<b>Development:</b> Python, FastAPI, React, Next.js, Firebase, Gemini/LLMs, REST APIs, Postman and Git/GitHub.",g:["skills","See all skills"]},
+{k:["client","manager","architect","rpa","team","stakeholder","collaborat","deliver"],a:"Syed collaborates with clients, Automation Project Managers and RPA Architects to deliver end-to-end solutions that optimize service delivery, working with project teams and stakeholders throughout the project lifecycle.",g:["experience","See experience"]},
+{k:["education","degree","college","study","studied","btech","university","school"],a:"B.Tech in Artificial Intelligence &amp; Data Science at Viswam Engineering College, Madanapalli (2022 to 2026).",g:["education","See education"]},
+{k:["certif","leader","president","association"],a:"Certifications: IBM Cloud Fundamentals, NPTEL Software Engineering, MERN Stack (AlgoPrep) and Java Automation Testing (QSpiders). He is President of the AI &amp; DS Student Association.",g:["education","See certifications"]},
+{k:["contact","email","phone","reach","hire","linkedin","github","call","touch"],a:"Email: ahmedsyed200326@gmail.com<br>Phone: +91 8019262003<br>LinkedIn and GitHub links are in the contact section.",g:["contact","Open contact"]},
+{k:["where","location","based","bangalore","city","india"],a:"Syed is based in Bangalore, India."},
+{k:["resume","cv","download"],a:"You can download the resume with the Resume button in the top bar."},
+{k:["hi","hello","hey","namaste"],a:"Hello! Ask me about Syed’s skills, projects, experience or how to contact him."}];
+var FB="I can only answer from Syed’s resume. Try asking about his <b>skills</b>, <b>projects</b>, <b>experience</b>, <b>MethodX approach</b> or <b>contact details</b>.";
+var QS=["What do you specialize in?","Which Watsonx tools do you use?","Show me your projects","What approach do you follow?","How can I contact you?"];
+var logEl=$("log");
+function say(c,h,g){var d=document.createElement("div");d.className="m "+c;d.innerHTML=h+(g?'<br><button type="button" class="chip sm go" data-go="'+g[0]+'">'+g[1]+' →</button>':"");logEl.appendChild(d);logEl.scrollTop=logEl.scrollHeight;return d}
+function match(q){var t=q.toLowerCase(),w=t.split(/[^a-z0-9+#]+/),best=null,bs=0;KB.forEach(function(e){var s=0;e.k.forEach(function(k){if(w.some(function(x){return x.indexOf(k)===0}))s++});if(s>bs){bs=s;best=e}});return best}
+function ask(q){q=q.trim();if(!q)return;say("u",esc(q));var e=match(q),ty=document.createElement("div");ty.className="m b typing";ty.innerHTML="<i></i><i></i><i></i>";logEl.appendChild(ty);logEl.scrollTop=logEl.scrollHeight;
+setTimeout(function(){ty.remove();say("b",e?e.a:FB,e?e.g:null)},RM?0:550)}
+$("sug").innerHTML=QS.map(function(q){return '<button type="button" class="chip sm">'+q+'</button>'}).join("");
+$("sug").onclick=function(e){var b=e.target.closest(".chip");if(b)ask(b.textContent)};
+$("cf").onsubmit=function(e){e.preventDefault();var v=$("cq").value;$("cq").value="";ask(v)};
+logEl.onclick=function(e){var b=e.target.closest("[data-go]");if(b)go(b.dataset.go)};
+say("b","Hi! I’m a simple rule-based assistant that answers from Syed’s resume. Pick a question below or type your own.");
+// skills tabs
+var ti=0,hlk="";
+$("tabs").innerHTML=CAP.map(function(c,i){return '<button type="button" class="chip" role="tab" aria-selected="'+(i===0)+'">'+esc(c[0])+'</button>'}).join("");
+function drawCap(){var c=CAP[ti];$("capbody").innerHTML='<p>'+esc(c[1])+'</p><div class="tags">'+c[2].split("|").map(function(x){return '<span class="tag'+(x===hlk?' hit':'')+'">'+esc(x)+'</span>'}).join("")+'</div>';[].forEach.call($("tabs").children,function(b,j){b.setAttribute("aria-selected",j===ti)})}
+$("tabs").onclick=function(e){var b=e.target.closest(".chip");if(!b)return;ti=[].indexOf.call($("tabs").children,b);hlk="";drawCap()};
+$("tabs").onkeydown=function(e){if(e.key==="ArrowRight"||e.key==="ArrowLeft"){ti=(ti+(e.key==="ArrowRight"?1:CAP.length-1))%CAP.length;hlk="";drawCap();$("tabs").children[ti].focus()}};drawCap();
+// MethodX stepper
+var fi=0,ft;
+$("rail").innerHTML=MX.map(function(f,i){return '<button type="button" class="fn" role="tab" aria-selected="'+(i===0)+'"><i>'+(i+1)+'</i>'+esc(f[0])+'</button>'}).join("");
+function fsel(i){fi=i;[].forEach.call($("rail").children,function(b,j){b.setAttribute("aria-selected",j===i);b.classList.toggle("done",j<=i)});$("rail").style.setProperty("--p",i/(MX.length-1));$("fdesc").innerHTML='<h3>Stage '+(i+1)+' of '+MX.length+': '+esc(MX[i][0])+'</h3><p>'+esc(MX[i][1])+'</p>'}
+function stop(){clearInterval(ft);ft=0;$("play").textContent="Play walkthrough"}
+$("rail").onclick=function(e){var b=e.target.closest(".fn");if(!b)return;stop();fsel([].indexOf.call($("rail").children,b))};
+$("rail").onkeydown=function(e){if(e.key==="ArrowRight"||e.key==="ArrowLeft"){stop();var n=(fi+(e.key==="ArrowRight"?1:MX.length-1))%MX.length;fsel(n);$("rail").children[n].focus()}};
+$("play").onclick=function(){if(ft){stop();return}$("play").textContent="Pause";fsel(0);ft=setInterval(function(){if(fi>=MX.length-1){stop();return}fsel(fi+1)},2200)};
+if(RM)$("play").hidden=true;fsel(0);
+// project explorer
+var xi=0,xs=0;
+$("etabs").innerHTML=X.map(function(x,i){return '<button type="button" class="chip" role="tab" aria-selected="'+(i===0)+'">'+esc(x[0])+'</button>'}).join("");
+function exDesc(){var n=X[xi][1][xs];$("exd").innerHTML='<h3>'+esc(n[0])+'</h3><p>'+esc(n[1])+'</p>';[].forEach.call($("ex").children,function(b,j){b.setAttribute("aria-selected",j===xs)})}
+function drawEx(){$("ex").innerHTML=X[xi][1].map(function(n,i){return '<button type="button" class="exn" role="tab" style="--k:'+i+'" aria-selected="'+(i===xs)+'"><b>Step '+(i+1)+'</b>'+esc(n[0])+'</button>'}).join("");exDesc();[].forEach.call($("etabs").children,function(b,j){b.setAttribute("aria-selected",j===xi)})}
+$("etabs").onclick=function(e){var b=e.target.closest(".chip");if(!b)return;xi=[].indexOf.call($("etabs").children,b);xs=0;drawEx()};
+$("ex").onclick=function(e){var b=e.target.closest(".exn");if(!b)return;xs=[].indexOf.call($("ex").children,b);exDesc()};
+$("ex").onkeydown=function(e){if(e.key==="ArrowRight"||e.key==="ArrowLeft"){xs=(xs+(e.key==="ArrowRight"?1:4))%5;exDesc();$("ex").children[xs].focus()}};
+drawEx();
+// project cards + filter + modal
+var t=function(a){return a.split("|").map(function(x){return '<span class="tag">'+esc(x)+'</span>'}).join("")};
+$("pg").innerHTML=P.map(function(p,i){return '<article class="proj rv" data-f="'+p[3]+'" style="--d:'+i*.08+'s"><div><h3>'+esc(p[0])+'</h3><p>'+esc(p[1])+'</p><div class="tags">'+t(p[2])+'</div><button type="button" class="more" data-i="'+i+'">View details</button></div></article>'}).join("");
+$("pf").innerHTML=["All","Watsonx","RPA","Python","FastAPI","Firebase"].map(function(c){return '<button type="button" class="chip" aria-pressed="'+(c==="All")+'">'+c+'</button>'}).join("");
+$("pf").onclick=function(e){var b=e.target.closest(".chip");if(!b)return;var c=b.textContent;[].forEach.call($("pf").children,function(x){x.setAttribute("aria-pressed",x===b)});[].forEach.call($("pg").children,function(a){a.hidden=!(c==="All"||a.dataset.f.split("|").indexOf(c)>-1)})};
+var pm=$("pm");
+function openP(i){var p=P[i];$("pt").textContent=p[0];$("pb").innerHTML='<p style="margin:0 0 14px;color:var(--mute)">'+esc(p[1])+'</p><div class="tags">'+t(p[2])+'</div><ul>'+p[4].map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul>';if(!pm.open)pm.showModal()}
+$("pg").onclick=function(e){var b=e.target.closest(".more");if(b)openP(+b.dataset.i)};
+$("px").onclick=function(){pm.close()};pm.addEventListener("click",function(e){if(e.target===pm)pm.close()});
+// command palette
+function go(id){var el=$(id);if(el)el.scrollIntoView({behavior:RM?"auto":"smooth"})}
+var SEC=[["home","Home"],["about","About"],["skills","Skills"],["delivery","Delivery"],["experience","Experience"],["projects","Projects"],["education","Education"],["contact","Contact"]],PI=[];
+SEC.forEach(function(s){PI.push({t:"Go to "+s[1],k:"Section",run:function(){go(s[0])}})});
+P.forEach(function(p,i){PI.push({t:p[0],k:"Project",run:function(){go("projects");openP(i)}})});
+CAP.forEach(function(c,ci){c[2].split("|").forEach(function(sk){PI.push({t:sk,k:"Skill · "+c[0],run:function(){ti=ci;hlk=sk;drawCap();go("skills")}})})});
+QS.forEach(function(q){PI.push({t:q,k:"Ask the assistant",run:function(){go("home");ask(q)}})});
+PI.push({t:"Download resume",k:"Action",run:function(){var a=document.createElement("a");a.href="Syed_Ahmed_Nawaz_Associate_System_Engineer_Resume.docx";a.download="";document.body.appendChild(a);a.click();a.remove()}});
+PI.push({t:"Copy email address",k:"Action",run:function(){$("copy").click();go("contact")}});
+PI.push({t:"Open GitHub",k:"Link",run:function(){open("https://github.com/Syed-Ahmed-shan","_blank","noopener")}});
+PI.push({t:"Open LinkedIn",k:"Link",run:function(){open("https://linkedin.com/in/syed-ahmad-nawaz-31a60a271","_blank","noopener")}});
+var pal=$("pal"),sel=0,res=[];
+function drawPal(){var q=$("pq").value.trim().toLowerCase();res=PI.filter(function(x){return!q||(x.t+" "+x.k).toLowerCase().indexOf(q)>-1}).slice(0,9);if(sel>=res.length)sel=0;
+$("pl").innerHTML=res.length?res.map(function(x,i){return '<li role="option" data-i="'+i+'" aria-selected="'+(i===sel)+'"><span>'+esc(x.t)+'</span><small>'+esc(x.k)+'</small></li>'}).join(""):'<li style="cursor:default;color:var(--mute)">No results</li>'}
+function runSel(i){var x=res[i];if(!x)return;pal.close();setTimeout(x.run,60)}
+function openPal(){sel=0;$("pq").value="";drawPal();if(!pal.open)pal.showModal();$("pq").focus()}
+$("kbtn").onclick=function(){$("links").classList.remove("open");openPal()};
+$("pq").oninput=function(){sel=0;drawPal()};
+$("pq").onkeydown=function(e){if(e.key==="ArrowDown"){e.preventDefault();sel=Math.min(sel+1,res.length-1);drawPal()}else if(e.key==="ArrowUp"){e.preventDefault();sel=Math.max(sel-1,0);drawPal()}else if(e.key==="Enter"){e.preventDefault();runSel(sel)}};
+$("pl").onclick=function(e){var li=e.target.closest("li[data-i]");if(li)runSel(+li.dataset.i)};
+pal.addEventListener("click",function(e){if(e.target===pal)pal.close()});
+addEventListener("keydown",function(e){if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"){e.preventDefault();pal.open?pal.close():openPal()}});
+// typed roles
+var R=["Associate System Engineer","Cognitive Process Automation","Watsonx Orchestrate & Assistant","RPA & Service Delivery"],ri=0,ci=0,del=false,ty=$("typed");
+if(RM){ty.textContent=R[0]}else{(function tick(){var w=R[ri];ci+=del?-1:1;ty.textContent=w.slice(0,ci);var s=del?35:70;if(!del&&ci===w.length){del=true;s=1400}else if(del&&ci===0){del=false;ri=(ri+1)%R.length;s=300}setTimeout(tick,s)})()}
+// reveal + counters
+function count(el){var n=+el.dataset.n;if(RM){el.textContent=n;return}var s=performance.now();(function f(now){var p=Math.min(1,(now-s)/900);el.textContent=Math.round(n*p);if(p<1)requestAnimationFrame(f)})(s)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("show");var b=e.target.querySelector("[data-n]");if(b)count(b);io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});
+// scroll spy / progress
+var secs=[].slice.call(document.querySelectorAll("main section")),ls=[].slice.call(document.querySelectorAll(".links a:not(.dl)")),bar=$("bar"),tl=$("tl"),topBtn=$("top");
+function sc(){var h=document.documentElement,y=window.scrollY;bar.style.width=(y/(h.scrollHeight-innerHeight)*100)+"%";var cur=secs[0].id;secs.forEach(function(s){if(s.getBoundingClientRect().top<innerHeight*.35)cur=s.id});ls.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+cur)});var r=tl.getBoundingClientRect();tl.style.setProperty("--p",Math.max(0,Math.min(100,(innerHeight*.6-r.top)/r.height*100))+"%");topBtn.classList.toggle("show",y>700)}
+addEventListener("scroll",sc,{passive:true});sc();
+topBtn.onclick=function(){scrollTo({top:0,behavior:RM?"auto":"smooth"})};
+var mb=$("menu"),lk=$("links");
+mb.onclick=function(){var o=lk.classList.toggle("open");mb.setAttribute("aria-expanded",o)};
+[].slice.call(lk.querySelectorAll("a")).forEach(function(a){a.addEventListener("click",function(){lk.classList.remove("open");mb.setAttribute("aria-expanded","false")})});
+// copy email + form
+$("copy").onclick=function(){var m="ahmedsyed200326@gmail.com",d=function(x){$("cm").textContent=x;setTimeout(function(){$("cm").textContent="Copy"},1800)};
+if(navigator.clipboard){navigator.clipboard.writeText(m).then(function(){d("Copied")},function(){d("Press Ctrl+C")})}else{d("Press Ctrl+C")}};
+var f=$("f"),ok=$("ok");
+f.onsubmit=function(ev){ev.preventDefault();var n=f.n.value.trim(),e=f.e.value.trim(),m=f.m.value.trim(),bad=false;
+function set(id,msg){$(id).textContent=msg;if(msg)bad=true}
+set("en",n?"":"Enter your name.");set("ee",/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)?"":"Enter a valid email address.");set("em",m.length>=10?"":"Write a message of at least 10 characters.");
+if(bad){ok.style.color="#c0392b";ok.textContent="Fix the highlighted fields and try again.";return}
+ok.style.color="#0f8a7d";ok.textContent="Opening your email app with the message filled in. Send it from there.";
+location.href="mailto:ahmedsyed200326@gmail.com?subject="+encodeURIComponent("Portfolio message from "+n)+"&body="+encodeURIComponent(m+"\n\n"+n+" ("+e+")")};
+</script>
+</body>
+</html>
